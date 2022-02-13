@@ -1,5 +1,6 @@
 Welcome to the anumby wiki!
-Welcome to the jouets wiki!
+
+anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki)
 
 5 étapes sont proposées ( électronique, arduino, wifi, robot, système )
 
@@ -25,7 +26,7 @@ les robots ; interagir avec un environnement
 
 
 ## Courses de voitures 
-
+Welcome to the jouets wiki!
 il faut un peu de soudure et de la lumière : le kit "festisol" est facile à monter : un support pour mettre 2 batteries, 2 cellules solaires pour monter une balance de lumière, 2 résistances identiques, et un bouchon en liège coupé en 2 : en position horizontale c'est une voiture tournesol ; vers le bas un circuit 24 en construisant un chemin avec des bouts de papier ; sans lumière : une voiture télécommandée par wifi ; les kits peuvent aussi être construits en bois ou en carton
 
 # étape 5 : systèmes
